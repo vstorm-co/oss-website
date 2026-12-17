@@ -28,6 +28,7 @@ const tools = [
   },
   {
     slug: "framework-comparison",
+    href: "https://vstorm.co/tools/ai-agent-framework-comparison/",
     icon: "📊",
     title: t["tools.comparison.title"] ?? "AI Framework Comparison Calculator",
     description:
@@ -37,6 +38,7 @@ const tools = [
   },
   {
     slug: "architecture-quiz",
+    href: "https://vstorm.co/tools/agent-architecture-quiz/",
     icon: "🧩",
     title: t["tools.quiz.title"] ?? "Agent Architecture Quiz",
     description:
@@ -87,7 +89,8 @@ const tools = [
       {
         tools.map((tool) => (
           <a
-            href={`/tools/${tool.slug}/`}
+            href={tool.href ?? `/tools/${tool.slug}/`}
+            {...(tool.href ? { target: "_blank", rel: "noopener" } : {})}
             class="reveal glass-card glow-card group hover:border-accent/30 rounded-2xl p-6 transition-all sm:p-8"
           >
             <div class="flex items-start gap-5">

@@ -35,6 +35,26 @@
       "destination": "https://oss.vstorm.co/:path",
       "statusCode": 301
     },
+    {
+      "source": "/tools/architecture-quiz",
+      "destination": "https://vstorm.co/tools/agent-architecture-quiz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/architecture-quiz/",
+      "destination": "https://vstorm.co/tools/agent-architecture-quiz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/framework-comparison",
+      "destination": "https://vstorm.co/tools/ai-agent-framework-comparison/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/framework-comparison/",
+      "destination": "https://vstorm.co/tools/ai-agent-framework-comparison/",
+      "statusCode": 301
+    },
     { "source": "/admin", "destination": "/", "statusCode": 301 },
     { "source": "/admin/", "destination": "/", "statusCode": 301 },
     { "source": "/admin/:path(.*)", "destination": "/", "statusCode": 301 },
